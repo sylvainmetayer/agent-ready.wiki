@@ -26,7 +26,8 @@
 24. A (Attendre et tenter de s'évader une fois le garde endormi)
 25. B (Baisser la tete et avancer prudemment)
 26. B (Suivre l'agent et l'aider)
-27. Bravo :) 
+27. A (Fin du jeu)
+28. Bravo :) 
 
 Plusieurs fins victorieuses sont possibles. Découvrez les autres par vous-même ! Des fins moins heureuses sont possibles, faites les bons choix :)
 
