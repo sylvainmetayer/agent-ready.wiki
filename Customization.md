@@ -1,5 +1,3 @@
-## "Customization"
-
 The game has some "customization" available to offer a custom experience.
 
 This customization is available in the `resources` folder. This folder contains some files that are described below.
