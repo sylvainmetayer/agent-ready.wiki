@@ -1,4 +1,4 @@
-## Chemin gagnant (un parmi d'autre) : 
+## Chemin gagnant (un parmi d'autre) 
 
 1. Commencer l'aventure 
 2. A (Suite) 
