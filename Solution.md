@@ -1,4 +1,4 @@
-Chemin gagnant (un parmi d'autre) : 
+## Chemin gagnant (un parmi d'autre) : 
 
 1. Commencer l'aventure 
 2. A (Suite) 
@@ -31,3 +31,19 @@ Chemin gagnant (un parmi d'autre) :
 Plusieurs fins victorieuses sont possibles. Découvrez les autres par vous-même ! Des fins moins heureuses sont possibles, faites les bons choix :)
 
 [[Voir le diagramme complet|diagram_story]]
+
+## Les cheats codes
+
+Vous n'êtes pas d'humeur à chercher des cheats codes par vous-même ?
+
+Les cheats code sont les suivants (à vous de découvrir les actions correspondantes) : 
+
+<details> 
+  <summary>Vous devriez vraiment chercher à les découvrir par vous même avant de lire ceci, des surprises vous attendent si vous vous trompez de cheats code :) </summary>
+   <p> 
+
+        - "i" "n" "g" "r" "e" "s" "s" "entrée" 
+        - "espace" "d" "e" "v" "espace" "entrée"
+        - "x" "m" "x" "m" "x" "m" "entrée"
+   </p> 
+</details>
