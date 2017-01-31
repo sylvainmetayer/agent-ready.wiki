@@ -10,3 +10,5 @@ Handle automatics actions, hits, life, a 15-20 sections' scenario, and at least 
 - The project must be return as ZIP, URL, or attachments.
 
 See how to [[set up your environment|installation]] and available [[customizations|Customization]] 
+
+Also, take a look at the [[diagram of the story|diagram_story]]
