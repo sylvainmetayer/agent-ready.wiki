@@ -1,0 +1,1 @@
+![Diagram of the story](https://github.com/sylvainmetayer/agent-ready/blob/master/doc/diagram.png)
