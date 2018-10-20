@@ -21,7 +21,7 @@ Install the local dependencies
 $ npm install
 ```
 
-## Commands
+## Commands
 
 Run the dev server
 ```console
